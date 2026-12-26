@@ -36,7 +36,7 @@ Versao pronta para publicacao estatica, com estrutura institucional completa, re
 ## Canais do escritorio
 - WhatsApp: `(91) 98209-6180`
 - E-mail: `advsergiorodrigues@gmail.com`
-- Instagram: `@sergiorodrigues`
+- Instagram: `@sergiosrodrigues`
 - Atendimento presencial em Belem/PA
 - Atendimento online para todo o Brasil
 - Consultas com hora marcada
